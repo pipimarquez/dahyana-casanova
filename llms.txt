@@ -1,0 +1,30 @@
+# Dahyana Casanova
+
+> Maquilladora profesional en Córdoba Capital, Argentina. Maquilla novias, invitadas, egresadas y quinceañeras, y también trabaja pasarela, teatro, cine y colaboraciones editoriales. Da cursos de automaquillaje básico y avanzado. Atiende en estudio o a domicilio.
+
+La reserva se confirma con una seña del 50% por WhatsApp. El sitio no publica precios ni agenda online: el presupuesto se pide por mensaje, y cada botón abre WhatsApp con un texto según el servicio.
+
+- Sitio: https://dahyana-casanova.vercel.app/
+- Ciudad: Córdoba Capital, Argentina
+- Modalidad: estudio o domicilio
+- Reserva: seña del 50% por WhatsApp
+- WhatsApp: https://wa.me/5493416017230
+- Experiencia: más de 10 años. Trabajó en MAC Cosmetics, Dior y Lancôme
+- Productos: MAC, Dior, Lancôme, Kryolan, Anastasia, BPerfect y Givenchy, entre otros
+- Instagram: https://www.instagram.com/dc.makupartist
+- TikTok: https://www.tiktok.com/@dc.makupartist
+
+## Páginas
+
+- [Inicio](https://dahyana-casanova.vercel.app/): Dahyana Casanova, maquilladora profesional en Córdoba Capital. Maquillaje para novias, egresadas y quinceañeras, y cursos de automaquillaje.
+- [Sobre mi](https://dahyana-casanova.vercel.app/sobre-mi.html): Experiencia, marcas y forma de trabajo.
+- [Servicios](https://dahyana-casanova.vercel.app/servicios.html): Novias, invitadas, egresadas, quinceañeras, pasarela y teatro.
+- [Novias](https://dahyana-casanova.vercel.app/novias.html): Maquillaje de novia, con prueba opcional y kit de retoque.
+- [Invitadas](https://dahyana-casanova.vercel.app/invitadas.html): Maquillaje para bodas y fiestas.
+- [Egresadas](https://dahyana-casanova.vercel.app/egresadas.html): Maquillaje para la fiesta de egresadas.
+- [Quinceañeras](https://dahyana-casanova.vercel.app/quinceaneras.html): Maquillaje para la fiesta de quince.
+- [Pasarela](https://dahyana-casanova.vercel.app/pasarela.html): Maquillaje para desfiles y colecciones.
+- [Teatro y cine](https://dahyana-casanova.vercel.app/teatro.html): Maquillaje y caracterización para escena y cámara.
+- [Curso](https://dahyana-casanova.vercel.app/curso.html): Automaquillaje básico y avanzado, de unas 3 horas. El básico entrega certificado.
+- [Colaboraciones](https://dahyana-casanova.vercel.app/colaboraciones.html): Editoriales, campañas y sesiones con fotógrafos, marcas y diseñadores.
+- [Preguntas frecuentes](https://dahyana-casanova.vercel.app/preguntas.html): Reserva, prueba, domicilio y productos.
