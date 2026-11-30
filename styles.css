@@ -503,6 +503,17 @@ a {
   text-transform: uppercase;
 }
 
+.brand-lockup .footer-place {
+  margin-top: 18px;
+  color: var(--muted);
+  font-weight: 400;
+  text-transform: none;
+}
+
+.brand-lockup .footer-place a {
+  color: inherit;
+}
+
 .footer h2 {
   margin: 0 0 16px;
   font-size: 18px;

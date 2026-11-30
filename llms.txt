@@ -6,6 +6,8 @@ La reserva se confirma con una seña del 50% por WhatsApp. El sitio no publica p
 
 - Sitio: https://dahyana-casanova.vercel.app/
 - Ciudad: Córdoba Capital, Argentina
+- Estudio: Pablo Groussac 4851, Córdoba
+- Horario: lunes a domingo, de 10 a 20 h
 - Modalidad: estudio o domicilio
 - Reserva: seña del 50% por WhatsApp
 - WhatsApp: https://wa.me/5493416017230
@@ -27,4 +29,4 @@ La reserva se confirma con una seña del 50% por WhatsApp. El sitio no publica p
 - [Teatro y cine](https://dahyana-casanova.vercel.app/teatro.html): Maquillaje y caracterización para escena y cámara.
 - [Curso](https://dahyana-casanova.vercel.app/curso.html): Automaquillaje básico y avanzado, de unas 3 horas. El básico entrega certificado.
 - [Colaboraciones](https://dahyana-casanova.vercel.app/colaboraciones.html): Editoriales, campañas y sesiones con fotógrafos, marcas y diseñadores.
-- [Preguntas frecuentes](https://dahyana-casanova.vercel.app/preguntas.html): Reserva, prueba, domicilio y productos.
+- [Preguntas frecuentes](https://dahyana-casanova.vercel.app/preguntas.html): Reserva, prueba, estudio en Pablo Groussac 4851 o domicilio, y productos.
